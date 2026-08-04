@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite:"
+title: "Wildfire Spread Prediction in the Brazilian Cerrado: A Regional Benchmark with Deep Learning Architectures"
+authors:
+  - family-names: "Lima Sena"
+    given-names: "Marcus V."
+    affiliation: "Instituto Militar de Engenharia (IME)"
+# TODO: add co-authors
+type: "dataset"
+date-released: "2026-01-01"  # TODO: update
+repository-code: "https://github.com/USUARIO/cerrado-wildfire-spread"
+license: "MIT"
+keywords:
+  - wildfire spread prediction
+  - Brazilian Cerrado
+  - deep learning
+  - remote sensing
+  - benchmark

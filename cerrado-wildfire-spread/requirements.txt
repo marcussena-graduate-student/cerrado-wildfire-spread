@@ -1,0 +1,20 @@
+# Core
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Data loading (for NDWS TFRecords)
+tensorflow>=2.12.0
+
+# Google Earth Engine (extraction only)
+# earthengine-api>=0.1.350
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0

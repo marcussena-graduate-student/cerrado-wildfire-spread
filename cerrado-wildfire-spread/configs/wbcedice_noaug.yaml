@@ -1,0 +1,33 @@
+# Experimental configuration: wbcedice, augmentation=false
+dataset:
+  name: cerrado
+  data_dir: data/cerrado_npz/
+  img_size: 64
+  crop_size: 64
+  target_feature: FireMask
+  fire_missing_value: -1
+
+training:
+  loss_fn: wbcedice
+  use_augmentation: false
+  batch_size: 32
+  n_epochs: 50
+  early_stopping_patience: 10
+  learning_rate_cnn: 1.0e-4
+  learning_rate_asufm: 5.0e-5
+  weight_decay: 1.0e-4
+  gradient_clip_norm: 1.0
+  use_amp: true
+  use_weighted_sampler: false
+
+evaluation:
+  split_seeds: [7, 42, 123, 2024, 31415]
+  buffer_radii: [0, 1, 2]
+
+models:
+  - U-Net
+  - AttU-Net
+  - R2U-Net
+  - WPN
+  - APAU-Net
+  - ASUFM
