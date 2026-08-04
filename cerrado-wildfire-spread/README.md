@@ -26,7 +26,7 @@ after adjusting for its more severe class imbalance.
 - Restricted to tiles with **confirmed frontal propagation**
 - Fire source: VIIRS VNP14A1 (Collection 2)
 
-The dataset is archived on Zenodo: **[DOI link]**
+The dataset is archived on Zenodo: **https://zenodo.org/records/21798260**
 
 Download it with:
 ```bash
