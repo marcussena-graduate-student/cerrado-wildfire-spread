@@ -1,11 +1,12 @@
 # Cerrado Wildfire Spread — A Regional Benchmark for Next-Day Fire Spread Prediction
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21798260.svg)](https://doi.org/10.5281/zenodo.21798260)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 The first deep learning benchmark for next-day wildfire spread prediction in
-the Brazilian Cerrado. This repository accompanies the paper *"[TÍTULO DO
-PAPER]"* ([venue], [ano]).
+the Brazilian Cerrado. This repository accompanies the paper *"Wildfire Spread Prediction in the Brazilian Cerrado:
+A Regional Benchmark with Deep Learning
+Architectures"* (Rio de Janeiro, 2026).
 
 ## Overview
 
@@ -75,13 +76,24 @@ comparison, are in the paper and under `results/`.
 
 ## Data sources and licensing
 
-This dataset is derived from publicly available sources. Please respect the
-terms of each:
-- VIIRS active fire (NASA, public domain)
-- [demais fontes: MODIS, ERA5/GEE, MapBiomas, WorldPop — com seus termos]
+This dataset is derived from publicly available remote-sensing products.
+The derived dataset is released under CC-BY-4.0 (see LICENSE-DATA).
+Users must provide attribution to the original data sources:
 
-Code is released under the MIT License. The derived dataset is released under
-CC-BY-4.0. If you use this benchmark, please cite:
+- **Fire detections:** VIIRS VNP14A1 V002 (NASA, public domain).
+  Giglio, L. (2023). doi:10.5067/VIIRS/VNP14A1.002
+- **Vegetation indices (NDVI, EVI):** MODIS MOD13A2 V061 (NASA, public domain).
+  Didan, K. (2021). doi:10.5067/MODIS/MOD13A2.061
+- **Surface temperature (LST):** MODIS MOD11A1 (NASA, public domain).
+- **Terrain (elevation, slope, aspect):** NASA SRTM V3 (public domain).
+  Farr, T.G. et al. (2007). Rev. Geophys., 45.
+- **Weather (temperature, wind, humidity, precipitation):** ERA5 reanalysis
+  (Copernicus Climate Change Service). Generated using Copernicus Climate
+  Change Service information (2024). Hersbach, H. et al. (2020). QJRMS.
+- **Drought index (PDSI):** TerraClimate (CC0, public domain).
+  Abatzoglou, J.T. et al. (2018). Scientific Data, 5, 170191.
+- **Population density:** WorldPop (CC-BY-4.0).
+  WorldPop & CIESIN (2018). doi:10.5258/SOTON/WP00675
 
 ```bibtex
 @inproceedings{SEU_BIBTEX,
@@ -94,4 +106,4 @@ CC-BY-4.0. If you use this benchmark, please cite:
 
 ## Contact
 
-[Nome], [instituição] — [email]
+Marcus V. Lima Sena, Instituto Militar de Engenharia — marcus.sena@ime.eb.br
