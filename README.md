@@ -1,6 +1,7 @@
 # Cerrado Wildfire Spread — A Regional Benchmark for Next-Day Fire Spread Prediction
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21798260.svg)](https://doi.org/10.5281/zenodo.21798260)
+## The datasets will be open to public after the paper is accepted for publication. Please stay tuned!
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 The first deep learning benchmark for next-day wildfire spread prediction in
@@ -25,8 +26,6 @@ after adjusting for its more severe class imbalance.
 - **2015–2024**, dry season, Brazilian Cerrado biome
 - Restricted to tiles with **confirmed frontal propagation**
 - Fire source: VIIRS VNP14A1 (Collection 2)
-
-The dataset is archived on Zenodo: **https://zenodo.org/records/21798260**
 
 Download it with:
 ```bash
